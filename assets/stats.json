@@ -1,34 +1,6 @@
 {
-  "additions": 425406,
+  "additions": 425415,
   "calendar": [
-    {
-      "count": 0,
-      "date": "2025-11-23"
-    },
-    {
-      "count": 0,
-      "date": "2025-11-24"
-    },
-    {
-      "count": 0,
-      "date": "2025-11-25"
-    },
-    {
-      "count": 0,
-      "date": "2025-11-26"
-    },
-    {
-      "count": 0,
-      "date": "2025-11-27"
-    },
-    {
-      "count": 0,
-      "date": "2025-11-28"
-    },
-    {
-      "count": 0,
-      "date": "2025-11-29"
-    },
     {
       "count": 0,
       "date": "2025-11-30"
@@ -1482,13 +1454,17 @@
       "date": "2026-11-27"
     },
     {
-      "count": 4,
+      "count": 5,
       "date": "2026-11-28"
+    },
+    {
+      "count": 1,
+      "date": "2026-11-29"
     }
   ],
-  "commits": 3036,
+  "commits": 3037,
   "contributed": 1,
-  "deletions": 75674,
+  "deletions": 75683,
   "followers": 10,
   "issues": 121,
   "languages": [
@@ -1527,5 +1503,5 @@
   "prs": 274,
   "repos": 26,
   "stars": 23,
-  "total_contributions": 3455
+  "total_contributions": 3457
 }
