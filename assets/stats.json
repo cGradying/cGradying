@@ -1,5 +1,5 @@
 {
-  "additions": 425437,
+  "additions": 428724,
   "calendar": [
     {
       "count": 0,
@@ -1462,50 +1462,54 @@
       "date": "2026-11-29"
     },
     {
-      "count": 1,
+      "count": 21,
       "date": "2026-11-30"
+    },
+    {
+      "count": 36,
+      "date": "2026-12-01"
     }
   ],
-  "commits": 3064,
+  "commits": 3120,
   "contributed": 2,
-  "deletions": 75729,
+  "deletions": 76681,
   "followers": 10,
   "issues": 121,
   "languages": [
     {
       "color": "#e34c26",
       "name": "HTML",
-      "pct": 42.437794764818904
+      "pct": 42.021542932136775
     },
     {
       "color": "#3178c6",
       "name": "TypeScript",
-      "pct": 15.216292016711671
+      "pct": 16.047894460363782
     },
     {
       "color": "#f1e05a",
       "name": "JavaScript",
-      "pct": 15.064750008915802
+      "pct": 14.916987151895064
     },
     {
       "color": "#dea584",
       "name": "Rust",
-      "pct": 11.983422464732017
+      "pct": 11.86588286140456
     },
     {
       "color": "#ff3e00",
       "name": "Svelte",
-      "pct": 7.47106889013444
+      "pct": 7.397788783690479
     },
     {
       "color": "#663399",
       "name": "CSS",
-      "pct": 5.016074169530812
+      "pct": 4.966873920613364
     }
   ],
   "loc_skipped": false,
   "prs": 277,
   "repos": 26,
   "stars": 23,
-  "total_contributions": 3488
+  "total_contributions": 3544
 }
