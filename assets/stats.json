@@ -1,5 +1,5 @@
 {
-  "additions": 470984,
+  "additions": 1043779,
   "calendar": [
     {
       "count": 0,
@@ -1462,50 +1462,50 @@
       "date": "2026-12-27"
     },
     {
-      "count": 1,
+      "count": 13,
       "date": "2026-12-28"
     }
   ],
-  "commits": 3489,
+  "commits": 3504,
   "contributed": 2,
-  "deletions": 84663,
+  "deletions": 89260,
   "followers": 12,
   "issues": 121,
   "languages": [
     {
+      "color": "#F05138",
+      "name": "Swift",
+      "pct": 58.051437790090866
+    },
+    {
       "color": "#e34c26",
       "name": "HTML",
-      "pct": 62.03843652734344
+      "pct": 25.153095438520722
     },
     {
       "color": "#3178c6",
       "name": "TypeScript",
-      "pct": 10.006974221402194
+      "pct": 4.057265007489452
     },
     {
       "color": "#f1e05a",
       "name": "JavaScript",
-      "pct": 9.794914685461633
+      "pct": 3.971286797129325
     },
     {
       "color": "#dea584",
       "name": "Rust",
-      "pct": 7.733338766728864
+      "pct": 3.4377130942632674
     },
     {
       "color": "#ff3e00",
       "name": "Svelte",
-      "pct": 5.021842004549814
-    },
-    {
-      "color": "#663399",
-      "name": "CSS",
-      "pct": 3.711262815223883
+      "pct": 2.036074380467993
     }
   ],
   "loc_skipped": false,
   "prs": 301,
-  "repos": 29,
+  "repos": 30,
   "stars": 24,
-  "total_contributions": 3940
+  "total_contributions": 3952
 }
